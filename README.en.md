@@ -1,33 +1,165 @@
-<img src="./assets/hero.svg" width="100%" alt="Chris Wang · Fintech / AI Product Manager" />
+<div align="center">
 
-[中文](https://github.com/Chris1Wang3)　·　**English**　 ·　 [All repositories](https://github.com/Chris1Wang3?tab=repositories)
+[中文](https://github.com/Chris1Wang3) · **English**
 
-I build AI products in fintech. When I read customer feedback, I look for recurring problems and ask what the smallest prototype could teach us.
+<br />
 
-## Selected work
+<img src="./assets/hero.svg" width="100%" alt="Chris Wang — Fintech and AI Product Manager" />
 
-### [Idea on Trial](https://github.com/Chris1Wang3/Idea-on-Trial)
+<br />
 
-These Agent Skills help product managers clarify a vague request, rehearse a PRD review, and compare meeting notes with the spec to catch decisions that never made it into the document.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2600&pause=850&color=16649E&center=true&vCenter=true&width=780&lines=Building+AI+products+that+turn+insight+into+action;Product+strategy+%C2%B7+Agent+workflows+%C2%B7+Rapid+prototyping;Make+the+problem+clear.+Make+the+solution+testable." alt="What Chris builds" />
 
-[Clarify a request](https://github.com/Chris1Wang3/Idea-on-Trial/tree/master/vague-requirement-unpacker)　·　[Rehearse a review](https://github.com/Chris1Wang3/Idea-on-Trial/tree/master/pm-requirement-review-simulator)　·　[Check decisions](https://github.com/Chris1Wang3/Idea-on-Trial/tree/master/reviewcourt)
+<br />
 
-### [VoC Radar](https://github.com/Chris1Wang3/lark-workflow-voc-radar)
+<a href="#selected-work"><img src="https://img.shields.io/badge/01-SELECTED%20WORK-eff7ff?style=for-the-badge&labelColor=c6e4ff&color=eff7ff" alt="Selected work" /></a>
+<a href="#how-i-build"><img src="https://img.shields.io/badge/02-HOW%20I%20BUILD-eff7ff?style=for-the-badge&labelColor=c6e4ff&color=eff7ff" alt="How I build" /></a>
+<a href="#toolkit"><img src="https://img.shields.io/badge/03-TOOLKIT-eff7ff?style=for-the-badge&labelColor=c6e4ff&color=eff7ff" alt="Toolkit" /></a>
+<a href="#github-activity"><img src="https://img.shields.io/badge/04-ACTIVITY-eff7ff?style=for-the-badge&labelColor=c6e4ff&color=eff7ff" alt="GitHub activity" /></a>
 
-The same issue can surface in a chat, an email, and a meeting. VoC Radar uses the Lark CLI to group related feedback from those channels and Base into a backlog the team can review.
+</div>
 
-[Explore the Lark workflow →](https://github.com/Chris1Wang3/lark-workflow-voc-radar)
+<br />
 
-## How I test an idea
+<table>
+<tr>
+<td width="60%" valign="top">
 
-Suppose someone says “Search is broken.” I’d start with the query and the results they saw. If the right item was already at the top and they skipped it, I’d prototype a clearer snippet and see whether they could pick the right result.
+### About
 
-**Tools**　HTML / JavaScript · Python · PowerShell · GitHub · Lark CLI
+I am a **Fintech / AI Product Manager** who turns ambiguous business problems into products people can see, test, and improve.
 
-## GitHub activity
+My work sits between product strategy and hands-on delivery: research, product framing, Agent workflows, rapid prototypes, and evidence-backed decision tools.
+
+> I care less about what AI can theoretically do and more about making real business problems clear, turning judgment into repeatable workflows, and shipping results that can be verified.
+
+</td>
+<td width="40%" valign="top">
+
+### At a glance
+
+**Focus**<br />
+AI-native product workflows
+
+**Current themes**<br />
+Product judgment · VoC · Agent Skills
+
+**Bias**<br />
+Evidence before opinion
+
+**Output**<br />
+Demos · workflows · decision assets
+
+</td>
+</tr>
+</table>
+
+---
+
+<a id="selected-work"></a>
+
+## 01 / Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ⚖️ [Idea on Trial](https://github.com/Chris1Wang3/Idea-on-Trial)
+
+Reusable Agent Skills for the uncomfortable questions that make product decisions stronger.
+
+`Idea stress test` · `Competitive research` · `PRD review` · `Requirement framing` · `Skill QA`
+
+<a href="https://github.com/Chris1Wang3/Idea-on-Trial"><img src="https://img.shields.io/badge/EXPLORE_THE_SKILLS-c6e4ff?style=for-the-badge&logo=github&logoColor=16649e" alt="Explore Idea on Trial Skills" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 📡 [VoC Radar](https://github.com/Chris1Wang3/lark-workflow-voc-radar)
+
+An evidence-first Agent workflow that turns scattered Feishu/Lark feedback into a prioritized, reviewable product backlog.
+
+`Multi-source intake` · `Evidence links` · `P0–P3 triage` · `Human approval gates`
+
+<a href="https://github.com/Chris1Wang3/lark-workflow-voc-radar"><img src="https://img.shields.io/badge/VIEW_THE_WORKFLOW-c6e4ff?style=for-the-badge&logo=github&logoColor=16649e" alt="View VoC Radar" /></a>
+
+</td>
+</tr>
+</table>
+
+---
+
+<a id="how-i-build"></a>
+
+## 02 / How I build
+
+| Stage | What I do | The artifact |
+|:--|:--|:--|
+| **Discover** | Find the real user and business tension behind the request | Evidence map · problem statement |
+| **Frame** | Make goals, constraints, risks, and success measures explicit | Product brief · decision record |
+| **Prototype** | Build the smallest experience that makes the idea discussable | Runnable demo · workflow |
+| **Validate** | Pressure-test with users, data, and cross-functional objections | Findings · prioritized fixes |
+| **Ship** | Package the result so the next person can reuse and operate it | Skill · playbook · release assets |
+
+```text
+good product work = clear problem × testable experience × reusable learning
+```
+
+---
+
+<a id="toolkit"></a>
+
+## 03 / Toolkit
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Product_Strategy-eff7ff?style=for-the-badge&logoColor=16649e" alt="Product strategy" />
+<img src="https://img.shields.io/badge/AI_Agents-eff7ff?style=for-the-badge&logo=openai&logoColor=16649e" alt="AI agents" />
+<img src="https://img.shields.io/badge/User_Research-eff7ff?style=for-the-badge&logoColor=16649e" alt="User research" />
+<img src="https://img.shields.io/badge/Rapid_Prototyping-eff7ff?style=for-the-badge&logoColor=16649e" alt="Rapid prototyping" />
+<img src="https://img.shields.io/badge/Agent_Skills-eff7ff?style=for-the-badge&logo=githubcopilot&logoColor=16649e" alt="Agent Skills" />
+
+<br />
+
+<img src="https://skillicons.dev/icons?i=html,js,python,powershell,bash,git,github&theme=light&perline=7" alt="HTML, JavaScript, Python, PowerShell, Bash, Git, and GitHub" />
+
+</div>
+
+---
+
+<a id="github-activity"></a>
+
+## 04 / GitHub activity
+
+<div align="center">
 
 <img width="49%" src="https://raw.githubusercontent.com/Chris1Wang3/Chris1Wang3/output/stats-en.svg" alt="Chris Wang's public GitHub stats" />
 <img width="49%" src="https://raw.githubusercontent.com/Chris1Wang3/Chris1Wang3/output/languages-en.svg" alt="Languages used in public projects" />
+
+<br />
+
 <img src="https://raw.githubusercontent.com/Chris1Wang3/Chris1Wang3/output/streak-en.svg" alt="GitHub contribution streak" />
 
-<img src="https://raw.githubusercontent.com/Chris1Wang3/Chris1Wang3/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contributions" />
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chris1Wang3/Chris1Wang3/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Chris1Wang3/Chris1Wang3/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/Chris1Wang3/Chris1Wang3/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation" />
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+### Make the problem clear. Make the solution testable.
+
+[Explore my work](https://github.com/Chris1Wang3?tab=repositories) · [Idea on Trial Skills](https://github.com/Chris1Wang3/Idea-on-Trial) · [SkillHub](https://www.skillhub.cn/dashboard) · [VoC Radar](https://github.com/Chris1Wang3/lark-workflow-voc-radar)
+
+<br />
+
+<sub>Turning real problems into reusable, verifiable outcomes.</sub>
+
+</div>

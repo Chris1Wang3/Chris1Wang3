@@ -133,8 +133,8 @@ function cardShell(title, content, description) {
   <desc id="desc">${escapeXml(description)}</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#fbfdfc"/>
-      <stop offset="1" stop-color="#eff8f6"/>
+      <stop offset="0" stop-color="#eff7ff"/>
+      <stop offset="1" stop-color="#dceeff"/>
     </linearGradient>
     <style>
       .title { font: 600 16px "Segoe UI", "Microsoft YaHei", sans-serif; }
@@ -143,9 +143,9 @@ function cardShell(title, content, description) {
       .mono { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     </style>
   </defs>
-  <rect x="1" y="1" width="493" height="193" rx="12" fill="url(#bg)" stroke="#d2e5df"/>
-  <rect x="18" y="20" width="3" height="18" rx="1.5" fill="#087562"/>
-  <text x="31" y="35" class="title" fill="#122f36">${escapeXml(title)}</text>
+  <rect x="1" y="1" width="493" height="193" rx="12" fill="url(#bg)" stroke="#a8ccee"/>
+  <rect x="18" y="20" width="3" height="18" rx="1.5" fill="#16649e"/>
+  <text x="31" y="35" class="title" fill="#102e4b">${escapeXml(title)}</text>
   ${content}
 </svg>`;
 }
@@ -174,8 +174,8 @@ function renderStats(stats, locale) {
   const content = positions
     .map(
       ({ x, y }, index) => `<g>
-    <text x="${x}" y="${y - 19}" class="label" fill="#48616a">${escapeXml(copy.labels[index])}</text>
-    <text x="${x}" y="${y + 10}" class="value" fill="#087562">${escapeXml(values[index])}</text>
+    <text x="${x}" y="${y - 19}" class="label" fill="#405e7a">${escapeXml(copy.labels[index])}</text>
+    <text x="${x}" y="${y + 10}" class="value" fill="#16649e">${escapeXml(values[index])}</text>
   </g>`,
     )
     .join("\n  ");
@@ -196,21 +196,21 @@ function renderLanguages(languages, locale) {
         empty: "No language data",
       };
 
-  const colors = ["#087562", "#74b98f", "#5c9f77", "#477f61", "#35614a"];
+  const colors = ["#16649e", "#74b98f", "#5c9f77", "#477f61", "#35614a"];
   const content = languages.length
     ? languages
         .map((item, index) => {
           const y = 63 + index * 27;
           const barWidth = Math.max(3, Math.round((item.percentage / 100) * 248));
           return `<g>
-    <text x="31" y="${y}" class="label" fill="#26444b">${escapeXml(item.language)}</text>
-    <text x="463" y="${y}" text-anchor="end" class="mono" fill="#48616a">${item.percentage.toFixed(1)}%</text>
-    <rect x="154" y="${y - 9}" width="248" height="7" rx="3.5" fill="#dcebe7"/>
+    <text x="31" y="${y}" class="label" fill="#204668">${escapeXml(item.language)}</text>
+    <text x="463" y="${y}" text-anchor="end" class="mono" fill="#405e7a">${item.percentage.toFixed(1)}%</text>
+    <rect x="154" y="${y - 9}" width="248" height="7" rx="3.5" fill="#cfe4f7"/>
     <rect x="154" y="${y - 9}" width="${barWidth}" height="7" rx="3.5" fill="${colors[index]}"/>
   </g>`;
         })
         .join("\n  ")
-    : `<text x="31" y="90" class="label" fill="#48616a">${escapeXml(copy.empty)}</text>`;
+    : `<text x="31" y="90" class="label" fill="#405e7a">${escapeXml(copy.empty)}</text>`;
 
   return cardShell(copy.title, content, copy.description);
 }
@@ -255,8 +255,8 @@ function renderStreak(streaks, locale) {
   const values = [`${streaks.current}${copy.suffix}`, `${streaks.longest}${copy.suffix}`, String(streaks.total)];
   const positions = [31, 186, 341];
   const content = positions.map((x, index) => `<g>
-    <text x="${x}" y="77" class="label" fill="#48616a">${escapeXml(copy.labels[index])}</text>
-    <text x="${x}" y="113" class="value" fill="#087562">${escapeXml(values[index])}</text>
+    <text x="${x}" y="77" class="label" fill="#405e7a">${escapeXml(copy.labels[index])}</text>
+    <text x="${x}" y="113" class="value" fill="#16649e">${escapeXml(values[index])}</text>
   </g>`).join("\n  ");
 
   return cardShell(copy.title, content, copy.description);
